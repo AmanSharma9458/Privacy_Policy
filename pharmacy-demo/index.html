@@ -1,161 +1,170 @@
 <!doctype html>
-<html lang="en">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Shiv Medical Store, Moradabad — Medicine Stock, Licence & Pharmacist</title>
-<meta name="description" content="Check medicine availability and MRP before you visit. Licensed retail pharmacy in Moradabad, Uttar Pradesh.">
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>ABC Medical Store, Moradabad</title>
+<meta name="description" content="Medicine stock, MRP, drug licence and registered pharmacist — ABC Medical Store, Moradabad.">
 <script src="https://cdn.sheetjs.com/xlsx-0.20.3/package/dist/xlsx.full.min.js"></script>
 <style>
-:root{--green:#0b6b4f;--green2:#0e8a64;--mint:#e7f6f0;--ink:#10231c;--muted:#5b6f67;--line:#dcebe4;--amber:#b7791f;--red:#b42318;--card:#fff;--bg:#f6faf8}
-*{box-sizing:border-box}body{margin:0;font-family:Inter,system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
-a{color:inherit;text-decoration:none}.wrap{max-width:1120px;margin:0 auto;padding:0 20px}
-header{position:sticky;top:0;z-index:20;background:rgba(255,255,255,.92);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:16px;padding:14px 0}
-.logo{display:flex;gap:12px;align-items:center;font-weight:800}.mark{width:42px;height:42px;border-radius:13px;background:linear-gradient(135deg,var(--green),var(--green2));color:#fff;display:grid;place-items:center;font-size:24px}
-.logo small{display:block;color:var(--muted);font-weight:600}.links{display:flex;gap:22px;color:var(--muted);font-weight:600;font-size:14px}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:12px 18px;font-weight:800;cursor:pointer;background:var(--green);color:#fff}
-.btn.light{background:#fff;color:var(--green);border:1px solid var(--line)}.btn.wa{background:#1faa55}
-.hero{background:radial-gradient(900px 420px at 85% -10%,#bfe9d8,transparent),linear-gradient(180deg,#eaf7f1,#f6faf8);padding:56px 0 42px}
-.badge{display:inline-block;background:#fff;border:1px solid var(--line);color:var(--green);border-radius:999px;padding:7px 12px;font-weight:800;font-size:13px}
-h1{font-size:clamp(36px,6vw,64px);line-height:1.02;margin:18px 0 14px;letter-spacing:-.03em}h1 em{color:var(--green);font-style:normal}
-.lead{font-size:19px;color:var(--muted);max-width:680px;line-height:1.55}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:26px}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:38px}.stat{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:18px}.stat b{font-size:28px;display:block}.stat span{color:var(--muted);font-size:13px;font-weight:700}
-section{padding:52px 0}h2{font-size:34px;letter-spacing:-.02em;margin:0 0 8px}.sub{color:var(--muted);margin:0 0 24px;line-height:1.55}
-.toolbar{display:flex;gap:12px;flex-wrap:wrap;margin-bottom:18px}.search{flex:1;min-width:240px;padding:14px 16px;border:1px solid var(--line);border-radius:14px;font-size:16px;background:#fff}
-.chip{border:1px solid var(--line);background:#fff;border-radius:999px;padding:10px 14px;font-weight:800;cursor:pointer}.chip.on{background:var(--green);color:#fff;border-color:var(--green)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:20px;box-shadow:0 8px 24px rgba(11,107,79,.05)}
-.card h3{margin:0 0 6px;font-size:17px}.comp{color:var(--muted);font-size:13px;text-transform:uppercase;letter-spacing:.04em;font-weight:700}
-.row{display:flex;justify-content:space-between;align-items:center;margin-top:18px}.price{font-size:22px;font-weight:900}.pill{font-size:12px;font-weight:900;border-radius:999px;padding:6px 10px;background:var(--mint);color:var(--green)}
-.pill.low{background:#fff4d6;color:var(--amber)}.pill.out{background:#ffe9e7;color:var(--red)}
-.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.panel{background:#fff;border:1px solid var(--line);border-radius:22px;padding:26px}
-.kv{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line)}.kv:last-child{border:0}.kv span{color:var(--muted)}.kv b{text-align:right}
-.check{list-style:none;padding:0;margin:0}.check li{padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}.check li:last-child{border:0}.tick{color:var(--green);font-weight:900}
-.avatar{width:76px;height:76px;border-radius:50%;background:linear-gradient(135deg,var(--green),#35b58a);color:#fff;display:grid;place-items:center;font-size:28px;font-weight:900}
-.notice{background:#10231c;color:#eafff5;border-radius:26px;padding:34px}.notice .sub{color:#b9d8cb}
-footer{padding:34px 0 110px;color:var(--muted);border-top:1px solid var(--line);background:#fff}
-.sticky{position:fixed;left:16px;right:16px;bottom:16px;z-index:30;display:none;gap:10px}.sticky a{flex:1;text-align:center}
-.upload{border:1.5px dashed #9fd3bd;background:#fff;border-radius:18px;padding:18px;margin-top:18px;color:var(--muted)}
-@media(max-width:820px){.links{display:none}.grid,.two{grid-template-columns:1fr}.stats{grid-template-columns:repeat(2,1fr)}.sticky{display:flex}section{padding:38px 0}}
-</style>
-</head>
-<body>
-<header><div class="wrap nav">
-  <a class="logo" href="#"><span class="mark">+</span><span>Shiv Medical Store<small>Moradabad, Uttar Pradesh</small></span></a>
-  <nav class="links"><a href="#stock">Medicine stock</a><a href="#licence">Licence</a><a href="#pharmacist">Pharmacist</a><a href="#visit">Visit us</a></nav>
-  <a class="btn wa" href="https://wa.me/917011848978?text=Namaste%2C%20mujhe%20ye%20medicine%20chahiye%3A%20" target="_blank" rel="noopener">WhatsApp us</a>
+:root{--g:#075e45;--g2:#0a7a58;--wa:#25d366;--ink:#14201b;--mut:#68766f;--line:#e3ece7;--bg:#f4f8f6;--mint:#e8f6ef}
+*{box-sizing:border-box}body{margin:0;font-family:system-ui,-apple-system,Segoe UI,Roboto,Arial,sans-serif;color:var(--ink);background:var(--bg)}
+a{text-decoration:none;color:inherit}.wrap{max-width:760px;margin:0 auto;padding:0 16px}
+.topbar{background:#1d1710;color:#fff;padding:10px 0;font-size:14px}.topbar a{text-decoration:underline;font-weight:800}
+.hero{background:radial-gradient(circle at 85% 10%,rgba(255,255,255,.14),transparent 34%),linear-gradient(160deg,#064c38,#0a7a58);color:#fff;padding:34px 0 74px}
+.cross{width:54px;height:54px;border:2px solid rgba(255,255,255,.55);border-radius:14px;background:#053d2d;display:grid;place-items:center;font-size:32px;font-weight:900}
+.welcome{margin-top:22px;opacity:.9}h1{font-size:clamp(38px,9vw,58px);line-height:1.02;margin:4px 0 18px;letter-spacing:-.02em}
+.detail{margin:10px 0;font-weight:600}.cta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}
+.btn{border-radius:14px;padding:16px;text-align:center;font-weight:900;font-size:17px}.call{background:#fff;color:var(--g)}.wa{background:var(--wa);color:#06351f}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);text-align:center;margin-top:28px;padding-top:20px;border-top:1px solid rgba(255,255,255,.25)}
+.stats b{font-size:26px;display:block}.stats span{opacity:.85;font-size:13px}
+.card{background:#fff;border:1px solid var(--line);border-radius:20px;padding:22px;margin:18px 0;box-shadow:0 10px 28px rgba(7,94,69,.06)}
+.stockcard{margin-top:-52px;position:relative}
+.head{display:flex;justify-content:space-between;align-items:center;gap:12px}h2{margin:0;font-size:26px;letter-spacing:-.01em}
+.live{background:var(--mint);color:var(--g);font-weight:900;font-size:13px;border-radius:999px;padding:7px 11px;white-space:nowrap}
+.sub{color:var(--mut);line-height:1.55}.searchrow{display:flex;gap:10px;margin:16px 0}
+.search{flex:1;min-width:0;padding:14px;border:1px solid var(--line);border-radius:13px;font-size:16px}
+.searchbtn{background:var(--g);color:#fff;border:0;border-radius:13px;padding:0 20px;font-weight:900;cursor:pointer}
+.med{display:flex;gap:14px;border:1px solid var(--line);border-radius:16px;padding:16px;margin:12px 0;background:#fff}
+.tile{width:46px;height:46px;flex:0 0 46px;border-radius:13px;background:var(--mint);display:grid;place-items:center;font-size:22px}
+.med h3{margin:0 0 4px;font-size:16px;text-transform:uppercase}.salt{color:var(--mut);font-size:12px;text-transform:uppercase;font-weight:700;letter-spacing:.03em}
+.pricerow{display:flex;justify-content:space-between;align-items:center;margin-top:12px}.price{font-weight:900;font-size:18px}
+.pill{font-size:12px;font-weight:900;border-radius:999px;padding:6px 10px;background:var(--mint);color:var(--g)}
+.pill.low{background:#fff1cf;color:#9a6500}.pill.out{background:#ffe7e4;color:#b42318}
+.viewall{display:block;text-align:center;color:var(--g);font-weight:900;padding:12px;cursor:pointer;background:none;border:0;width:100%;font-size:16px}
+.eyebrow{color:var(--mut);text-transform:uppercase;font-size:12px;font-weight:900;letter-spacing:.08em}
+.kv{display:flex;justify-content:space-between;gap:18px;padding:13px 0;border-bottom:1px solid var(--line)}.kv:last-child{border:0}.kv span{color:var(--mut)}.kv b{text-align:right}
+.center{text-align:center}.avatar{width:104px;height:104px;border-radius:50%;margin:0 auto 14px;background:linear-gradient(135deg,var(--g),#2cae82);color:#fff;display:grid;place-items:center;font-size:36px;font-weight:900}
+.order{background:#f7faf8;border:1px solid var(--line);border-radius:16px;padding:18px;margin:16px 0}
+.checks{background:var(--mint);border-radius:16px;padding:18px}.checks b{font-size:20px}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:14px}.two .card{margin:0}
+.pay{display:grid;gap:10px;margin-top:12px}.pay span{border:1px solid var(--line);border-radius:12px;padding:11px;font-weight:800}
+.banner{background:var(--mint);border-radius:20px;padding:24px;margin:18px 0}.banner a{color:var(--g);font-weight:900}
+.gallery{display:grid;grid-template-columns:1fr 1fr;gap:12px}.ph{height:150px;border-radius:16px;display:flex;align-items:flex-end;padding:14px;color:#fff;font-weight:900;background:linear-gradient(160deg,#0a7a58,#063d2c)}
+.ph:nth-child(2){background:linear-gradient(160deg,#12805c,#0a4d38)}.ph:nth-child(3){background:linear-gradient(160deg,#0d6e50,#052f22)}.ph:nth-child(4){background:linear-gradient(160deg,#15936b,#07402e)}
+.offer{background:#fff7e8;border:1px solid #f0dfba;border-radius:20px;padding:26px;margin:18px 0}
+.offer h2{line-height:1.35}.strike{text-decoration:line-through;color:var(--mut);font-size:20px}.bigprice{font-size:42px;font-weight:900;color:var(--g)}
+footer{background:#10231c;color:#dcebe4;padding:34px 0 130px;margin-top:26px}footer h3{color:#fff}
+.qr{width:132px;height:132px;background:#fff;color:#10231c;border-radius:14px;display:grid;place-items:center;text-align:center;font-weight:900;padding:12px;margin:14px 0}
+.sticky{position:fixed;left:0;right:0;bottom:0;background:#fff;border-top:1px solid var(--line);box-shadow:0 -8px 24px rgba(0,0,0,.08);display:grid;grid-template-columns:repeat(4,1fr);padding:10px 10px calc(10px + env(safe-area-inset-bottom));z-index:30}
+.sticky a{text-align:center;font-weight:800;font-size:13px;padding:9px 4px;border-radius:13px}.sticky .on{background:var(--g);color:#fff}
+.sticky small{display:block;font-size:19px}
+.upload{border:1.5px dashed #9fd3bd;border-radius:16px;padding:16px;color:var(--mut);margin-top:14px}
+@media(min-width:900px){.wrap{max-width:980px}.medgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 14px}}
+</style></head><body>
+
+<div class="topbar"><div class="wrap">Demo store with sample details<br><a href="#offer">Get this website for ₹4,999</a></div></div>
+
+<header class="hero"><div class="wrap">
+<div class="cross">+</div>
+<div class="welcome">Welcome to</div>
+<h1>ABC Medical Store</h1>
+<div class="detail">✓&nbsp; Licensed retail pharmacy</div>
+<div class="detail">📍&nbsp; Moradabad, Uttar Pradesh 244001</div>
+<div class="detail">🕐&nbsp; Mon – Sat: 8:00 AM – 10:00 PM<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sunday: 9:00 AM – 2:00 PM</div>
+<div class="cta"><a class="btn call" href="tel:+917017383153">📞 Call</a><a class="btn wa" href="https://wa.me/917017383153" target="_blank" rel="noopener">WhatsApp</a></div>
+<div class="stats"><div><b id="count">60</b><span>Medicines</span></div><div><b>2</b><span>Licences</span></div><div><b id="updated">—</b><span>Updated</span></div></div>
 </div></header>
 
-<main>
-<div class="hero"><div class="wrap">
-  <span class="badge">✓ Licensed retail pharmacy · Stock updated <span id="updated">today</span></span>
-  <h1>Check your medicine<br>before you <em>visit.</em></h1>
-  <p class="lead">Live stock, clear MRP, verified drug licence and a registered pharmacist at the counter — everything a customer needs, on one simple page.</p>
-  <div class="cta"><a class="btn" href="#stock">Check medicine stock</a><a class="btn light" href="tel:+917011848978">Call 70118 48978</a></div>
-  <div class="stats">
-    <div class="stat"><b id="count">—</b><span>Medicines listed</span></div>
-    <div class="stat"><b>2</b><span>Drug licences (Form 20 &amp; 21)</span></div>
-    <div class="stat"><b>8 AM–10 PM</b><span>Monday to Saturday</span></div>
-    <div class="stat"><b>UPI · Card · Cash</b><span>Payment modes</span></div>
-  </div>
-</div></div>
+<main class="wrap">
+<section class="card stockcard" id="stock">
+<div class="head"><h2>Medicine stock</h2><span class="live">● Live stock</span></div>
+<p class="sub">Check availability and MRP before you visit</p>
+<div class="searchrow"><input class="search" id="q" type="search" placeholder="Search medicine or salt, e.g. Dolo"><button class="searchbtn" id="searchbtn">Search</button></div>
+<div class="medgrid" id="grid"><p class="sub">Loading stock…</p></div>
+<button class="viewall" id="viewall">View all 60 medicines →</button>
+<div class="upload"><b style="color:var(--ink)">Store owner:</b> update stock from your Excel sheet — pick the file and this page refreshes instantly. Columns: name, composition, mrp, stock.
+<div style="margin-top:10px"><input type="file" id="file" accept=".xlsx,.xls,.csv"></div></div>
+</section>
 
-<section id="stock"><div class="wrap">
-  <h2>Medicine stock</h2>
-  <p class="sub">Search by medicine or composition. Prices shown are MRP. Stock is refreshed from the store’s Excel sheet — no backend needed.</p>
-  <div class="toolbar">
-    <input class="search" id="q" type="search" placeholder="Search medicine, e.g. Dolo, Pantoprazole…">
-    <button class="chip on" data-f="All">All</button>
-    <button class="chip" data-f="In stock">In stock</button>
-    <button class="chip" data-f="Low">Low</button>
-    <button class="chip" data-f="Out of stock">Out of stock</button>
-  </div>
-  <div class="grid" id="grid"><p class="sub">Loading stock…</p></div>
-  <div class="upload">
-    <b style="color:var(--ink)">Store owner demo:</b> choose your updated Excel (.xlsx) or CSV file and this page re-renders instantly in the browser.
-    Columns: <code>name, composition, mrp, stock, category</code>.
-    <div style="margin-top:12px"><input type="file" id="file" accept=".xlsx,.xls,.csv"></div>
-  </div>
-</div></section>
+<section class="card"><div class="eyebrow">Verified licence information</div><h2 style="margin-top:6px">Drug licence details</h2>
+<div class="kv"><span>Firm name</span><b>ABC Medical Store</b></div>
+<div class="kv"><span>Licence holder</span><b>Harsh Gola</b></div>
+<div class="kv"><span>Form 20</span><b>UP1420000000<br><small>Valid till 31 Mar 2030</small></b></div>
+<div class="kv"><span>Form 21</span><b>UP1421000000<br><small>Valid till 31 Mar 2030</small></b></div>
+<div class="kv"><span>Licensed premises</span><b>Moradabad, Uttar Pradesh 244001</b></div></section>
 
-<section id="licence" style="padding-top:0"><div class="wrap two">
-  <div class="panel">
-    <h2>Drug licence details</h2><p class="sub">Verified licence information, as required for a public pharmacy website.</p>
-    <div class="kv"><span>Firm name</span><b>ABC Medical Store</b></div>
-    <div class="kv"><span>Licence holder</span><b>Harsh Gola</b></div>
-    <div class="kv"><span>Form 20</span><b>UP1420000000 · Valid till 31 Mar 2030</b></div>
-    <div class="kv"><span>Form 21</span><b>UP1421000000 · Valid till 31 Mar 2030</b></div>
-    <div class="kv"><span>Licensed premises</span><b>Moradabad, Uttar Pradesh 244001</b></div>
-  </div>
-  <div class="panel" id="pharmacist">
-    <div class="avatar">AV</div>
-    <h2 style="margin-top:16px">Amit Verma</h2><p class="sub">Registered pharmacist · B.Pharm · U.P. State Pharmacy Council</p>
-    <div class="kv"><span>Registration no.</span><b>UP-000000</b></div>
-    <div class="kv"><span>At the counter</span><b>Monday–Saturday, 10 AM–8 PM</b></div>
-    <p class="sub" style="margin-top:16px">Ask about doses, side effects and lower-cost generic options.</p>
-  </div>
-</div></section>
+<section class="card center"><div class="avatar">AV</div><div class="eyebrow">Registered pharmacist</div>
+<h2 style="margin-top:6px">Amit Verma</h2>
+<p class="sub">Registration no. <b style="color:var(--ink)">UP-000000</b><br>Qualification <b style="color:var(--ink)">B.Pharm</b><br>U.P. State Pharmacy Council</p>
+<p class="sub">At the counter Monday to Saturday, 10 AM to 8 PM. Ask about doses, side effects and lower-cost generic options.</p></section>
 
-<section style="padding-top:0"><div class="wrap">
-  <div class="notice">
-    <span class="badge">UP FSDA · 1 Oct 2026</span>
-    <h2 style="margin-top:16px">Every pharmacy must now have a public website</h2>
-    <p class="sub">The UP FSDA order makes a public website and a counter QR code compulsory for pharmacies: drug licence, registered pharmacist and weekly stock list, kept updated, with the website address and QR displayed prominently at the counter.</p>
-    <ul class="check">
-      <li><span class="tick">✓</span> Public website live</li>
-      <li><span class="tick">✓</span> Drug licence displayed</li>
-      <li><span class="tick">✓</span> Registered pharmacist displayed</li>
-      <li><span class="tick">✓</span> Stock list with MRP, updated from Excel</li>
-      <li><span class="tick">✓</span> Counter QR code ready to print</li>
-    </ul>
-  </div>
-</div></section>
+<section class="card"><div class="eyebrow">In the news</div>
+<h2 style="margin-top:6px">Every pharmacy must now have a public website</h2>
+<p class="sub">The UP FSDA order of 1 October 2026 makes a public website and a counter QR code compulsory for pharmacies.</p>
+<div class="order"><b>📄 Office of the Commissioner, Food Safety and Drug Administration, Uttar Pradesh, Lucknow</b>
+<p class="sub">FSDA / 2026-27 / 838 · 1 October 2026<br>Sections 18(B), 22(1)(cca) and 22(1)(d) of the Drugs and Cosmetics Act, 1940, read with paragraph 25 of the Drug Price Control Order (DPCO), 2013</p>
+<b>Official order</b> · <span style="color:var(--g);font-weight:800">Read the full order</span></div>
+<p class="sub">UP FSDA · 1 Oct 2026</p><h3>UP FSDA Order No. 838</h3>
+<p class="sub">Every retail pharmacy in Uttar Pradesh must have a public website showing its drug licence, registered pharmacist and weekly stock list. It must keep the website updated, and display the address and QR code prominently at the counter.</p>
+<div class="checks"><b>Our store meets every check</b><p class="sub" style="margin:8px 0">5 of 5 checks passed on licence, pharmacist, stock and website details.</p><span style="color:var(--g);font-weight:900">View our checklist</span></div></section>
 
-<section id="visit" style="padding-top:0"><div class="wrap two">
-  <div class="panel"><h2>Visit us</h2><p class="sub">ABC Medical Store<br>Moradabad, Uttar Pradesh 244001</p>
-    <div class="kv"><span>Monday – Saturday</span><b>8:00 AM – 10:00 PM</b></div>
-    <div class="kv"><span>Sunday</span><b>9:00 AM – 2:00 PM</b></div>
-    <div class="kv"><span>Phone</span><b><a href="tel:+917011848978">70118 48978</a></b></div>
-  </div>
-  <div class="panel"><h2>Can’t find your medicine?</h2><p class="sub">Send us the name on WhatsApp and we will check for you. You can also send a photo of your prescription.</p>
-    <a class="btn wa" href="https://wa.me/917011848978?text=Namaste%2C%20mujhe%20ye%20medicine%20chahiye%3A%20" target="_blank" rel="noopener">Request a medicine on WhatsApp</a>
-    <p class="sub" style="margin-top:18px">Payment modes: UPI · Card · Cash</p>
-  </div>
-</div></section>
+<div class="two">
+<section class="card"><h2 style="font-size:21px">🕐 Opening hours</h2>
+<p class="sub">Monday – Saturday<br><b style="color:var(--ink)">8:00 AM – 10:00 PM</b></p>
+<p class="sub">Sunday<br><b style="color:var(--ink)">9:00 AM – 2:00 PM</b></p></section>
+<section class="card"><h2 style="font-size:21px">💳 Payment modes</h2>
+<div class="pay"><span>UPI</span><span>Card</span><span>Cash</span></div></section>
+</div>
+
+<section class="banner"><h2>Can't find your medicine?</h2>
+<p class="sub">Send us the name on WhatsApp and we will check for you.</p>
+<a href="https://wa.me/917017383153?text=Namaste%2C%20mujhe%20ye%20medicine%20chahiye%3A%20" target="_blank" rel="noopener">Request a medicine →</a></section>
+
+<section class="card"><div class="eyebrow">Visit us</div><h2 style="margin:6px 0 16px">Inside our store</h2>
+<div class="gallery"><div class="ph">Well-stocked store</div><div class="ph">Expert advice</div><div class="ph">Organised dispensary</div><div class="ph">Genuine medicines</div></div></section>
+
+<section class="offer" id="offer"><h2>ऐसी ही वेबसाइट अपने मेडिकल स्टोर के नाम से बनवाएँ</h2>
+<p class="sub">✓ आपकी दुकान के नाम, लाइसेंस और फार्मासिस्ट की जानकारी के साथ<br>✓ दवाओं का स्टॉक और MRP, Excel से अपडेट<br>✓ काउंटर के लिए QR कोड</p>
+<p class="sub"><b>सीमित समय का ऑफ़र</b></p>
+<div><span class="strike">₹7,999</span> <span class="bigprice">₹4,999</span></div>
+<p class="sub">एक बार भुगतान<br>या ₹499 महीना, 12 महीने तक</p>
+<div class="cta"><a class="btn wa" href="https://wa.me/917017383153?text=Mujhe%20apne%20medical%20store%20ke%20liye%20website%20banwani%20hai" target="_blank" rel="noopener">ऑर्डर करें</a><a class="btn call" href="tel:+917017383153">फ़ोन करें</a></div></section>
 </main>
 
-<footer><div class="wrap">Shiv Medical Store, Moradabad · Demo website — replace licence, pharmacist and stock details with the store’s verified information before going live.<br>Scan the counter QR code to open this page.</div></footer>
-<div class="sticky"><a class="btn light" href="tel:+917011848978">Call</a><a class="btn wa" href="https://wa.me/917011848978" target="_blank" rel="noopener">WhatsApp</a></div>
+<footer><div class="wrap">
+<h3>ABC Medical Store</h3><p>Moradabad, Uttar Pradesh 244001</p>
+<h3>Contact</h3><p><a href="tel:+917017383153">7017383153</a><br><a href="https://wa.me/917017383153" target="_blank" rel="noopener">WhatsApp us</a></p>
+<h3>Opening hours</h3><p>Mon – Sat: 8:00 AM – 10:00 PM<br>Sunday: 9:00 AM – 2:00 PM</p>
+<div class="qr">QR<br><small>Scan to open</small></div>
+<p><small>Information published per the UP FSDA directive of October 2026. Medicines are not sold online. Demo store with sample details.</small></p>
+<p><small>© 2026 ABC Medical Store</small></p>
+</div></footer>
+
+<nav class="sticky">
+<a href="tel:+917017383153"><small>📞</small>Call</a>
+<a href="https://wa.me/917017383153" target="_blank" rel="noopener"><small>💬</small>WhatsApp</a>
+<a href="https://www.google.com/maps/search/?api=1&query=Moradabad+Uttar+Pradesh+244001" target="_blank" rel="noopener"><small>📍</small>Directions</a>
+<a class="on" href="#stock"><small>💊</small>Stock</a>
+</nav>
 
 <script>
-let products=[], filter='All';
-const grid=document.getElementById('grid'), q=document.getElementById('q');
+let products=[],showAll=false;
+const grid=document.getElementById('grid'),q=document.getElementById('q'),viewall=document.getElementById('viewall');
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function normalise(rows){return rows.map(r=>{const o={};Object.keys(r).forEach(k=>o[k.trim().toLowerCase()]=r[k]);
-  return{name:o.name||o.medicine||'',composition:o.composition||o.salt||'',mrp:o.mrp||o.price||'',stock:o.stock||o.availability||'In stock',category:o.category||''}}).filter(p=>p.name)}
+return{name:o.name||o.medicine||'',composition:o.composition||o.salt||'',mrp:o.mrp||o.price||'',stock:o.stock||o.availability||'In stock'}}).filter(p=>p.name)}
 function render(){
-  const term=q.value.trim().toLowerCase();
-  const list=products.filter(p=>(filter==='All'||p.stock===filter)&&(!term||(p.name+' '+p.composition+' '+p.category).toLowerCase().includes(term)));
-  document.getElementById('count').textContent=products.length||'—';
-  grid.innerHTML=list.length?list.map(p=>`<article class="card"><h3>${esc(p.name)}</h3><div class="comp">${esc(p.composition)}</div>
-    <div class="row"><span class="price">₹${Number(p.mrp||0).toFixed(2)}</span>
-    <span class="pill ${p.stock==='Low'?'low':p.stock==='Out of stock'?'out':''}">${esc(p.stock)}</span></div></article>`).join('')
-    :'<p class="sub">No medicine matches. WhatsApp us the name and we will check.</p>';
+ const term=q.value.trim().toLowerCase();
+ let list=products.filter(p=>!term||(p.name+' '+p.composition).toLowerCase().includes(term));
+ const total=list.length; if(!showAll&&!term)list=list.slice(0,9);
+ document.getElementById('count').textContent=products.length||60;
+ viewall.textContent=showAll?'Show less ↑':('View all '+products.length+' medicines →');
+ viewall.style.display=(!term&&products.length>9)?'block':'none';
+ grid.innerHTML=list.length?list.map(p=>`<article class="med"><div class="tile">💊</div><div style="flex:1;min-width:0">
+ <h3>${esc(p.name)}</h3>${p.composition?`<div class="salt">${esc(p.composition)}</div>`:''}
+ <div class="pricerow"><span class="price">₹${Number(p.mrp||0).toFixed(2)}</span>
+ <span class="pill ${p.stock==='Low'?'low':p.stock==='Out of stock'?'out':''}">● ${esc(p.stock)}</span></div></div></article>`).join('')
+ :'<p class="sub">No medicine matches. WhatsApp us the name and we will check.</p>';
 }
-document.querySelectorAll('.chip').forEach(c=>c.onclick=()=>{document.querySelectorAll('.chip').forEach(x=>x.classList.remove('on'));c.classList.add('on');filter=c.dataset.f;render()});
-q.oninput=render;
+q.oninput=render;document.getElementById('searchbtn').onclick=render;
+viewall.onclick=()=>{showAll=!showAll;render()};
 async function load(){
-  // 1) Excel hosted beside the page wins; 2) otherwise products.csv (Excel → Save As CSV).
-  try{const r=await fetch('products.xlsx?v='+Date.now());if(!r.ok)throw 0;
-    const wb=XLSX.read(await r.arrayBuffer());products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));}
-  catch(e){const r=await fetch('products.csv?v='+Date.now());const wb=XLSX.read(await r.text(),{type:'string'});
-    products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));}
-  document.getElementById('updated').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short'});
-  render();
+ try{const r=await fetch('products.xlsx?v='+Date.now());if(!r.ok)throw 0;
+  const wb=XLSX.read(await r.arrayBuffer());products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));}
+ catch(e){const r=await fetch('products.csv?v='+Date.now());const wb=XLSX.read(await r.text(),{type:'string'});
+  products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));}
+ document.getElementById('updated').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short'});
+ render();
 }
 document.getElementById('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;
-  const wb=XLSX.read(await f.arrayBuffer());products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));render();};
+ const wb=XLSX.read(await f.arrayBuffer());products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));showAll=true;render();};
 load().catch(()=>{grid.innerHTML='<p class="sub">Stock could not be loaded. Please call or WhatsApp the store.</p>'});
-</script>
-</body>
-</html>
+</script></body></html>

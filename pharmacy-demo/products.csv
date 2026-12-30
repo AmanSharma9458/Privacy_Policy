@@ -1,13 +1,61 @@
 name,composition,mrp,stock,category
-DOLO 650 TAB 15'S,Paracetamol 650mg,33,In stock,Fever & Pain
-PAN 40 TAB 15'S,Pantoprazole 40mg,162,In stock,Acidity
-TELMA 40 TAB 15'S,Telmisartan 40mg,236,In stock,BP Care
-GLYCOMET GP 1 TAB,Metformin + Glimepiride,138,Out of stock,Diabetes
-SHELCAL 500 TAB 15'S,Calcium + Vitamin D3,128,Low,Supplements
-MONTAIR LC TAB 10'S,Montelukast + Levocetirizine,262.50,In stock,Allergy
-AZITHRAL 500 TAB 5'S,Azithromycin 500mg,119.50,Low,Antibiotic
-LIV 52 TAB 100'S,Ayurvedic liver care,185,In stock,Ayurvedic
-ORS ELECTRAL SACHET,Oral Rehydration Salt,21,In stock,Essentials
-CROCIN ADVANCE TAB 15'S,Paracetamol 500mg,30,In stock,Fever & Pain
-DIGENE GEL 200ML,Antacid gel,145,In stock,Acidity
-BECOSULES CAP 20'S,Vitamin B Complex,55,In stock,Supplements
+DOLO 650 TAB 15'S,Paracetamol 650mg,33,In stock,
+PAN 40 TAB 15'S,Pantoprazole 40mg,162,In stock,
+TELMA 40 TAB 15'S,Telmisartan 40mg,236,In stock,
+GLYCOMET GP 1 TAB,Metformin + Glimepiride,138,Out of stock,
+SHELCAL 500 TAB 15'S,Calcium + Vitamin D3,128,Low,
+MONTAIR LC TAB 10'S,Montelukast + Levocetirizine,262.5,In stock,
+AZITHRAL 500 TAB 5'S,Azithromycin 500mg,119.5,Low,
+LIV 52 TAB 100'S,,185,In stock,
+ORS ELECTRAL SACHET,Oral Rehydration Salt,21,In stock,
+CROCIN ADVANCE TAB 15'S,Paracetamol 500mg,30.0,In stock,
+DIGENE GEL 200ML,Antacid,145.0,In stock,
+BECOSULES CAP 20'S,Vitamin B Complex,55.0,In stock,
+OMEZ 20 CAP 15'S,Omeprazole 20mg,72.0,In stock,
+METROGYL 400 TAB 15'S,Metronidazole 400mg,28.0,Low,
+CETZINE TAB 10'S,Cetirizine 10mg,42.0,In stock,
+VOLINI GEL 30G,Diclofenac gel,135.0,In stock,
+BETADINE OINTMENT 20G,Povidone iodine,95.0,In stock,
+ENO SACHET,Fruit salt,10.0,In stock,
+PUDIN HARA CAP 10'S,Ayurvedic digestive,40.0,In stock,
+VICKS VAPORUB 25ML,Menthol balm,85.0,Low,
+HANSAPLAST STRIPS 10'S,Adhesive bandage,30.0,In stock,
+THERMOMETER DIGITAL,Digital thermometer,199.0,In stock,
+BP MONITOR ARM TYPE,Digital BP monitor,1499.0,Low,
+GLUCOMETER STRIPS 25'S,Blood glucose strips,649.0,In stock,
+SANITIZER 200ML,Hand sanitizer,99.0,In stock,
+FACE MASK 3-PLY 10'S,Disposable mask,50.0,In stock,
+GLOVES EXAMINATION 10'S,Latex gloves,80.0,Out of stock,
+COTTON ROLL 100G,Absorbent cotton,45.0,In stock,
+DETTOL ANTISEPTIC 250ML,Chloroxylenol,110.0,In stock,
+SAVLON LIQUID 200ML,Antiseptic liquid,95.0,In stock,
+REVITAL H CAP 30'S,Multivitamin,310.0,In stock,
+SUPRADYN TAB 15'S,Multivitamin,65.0,In stock,
+LIMCEE TAB 15'S,Vitamin C 500mg,25.0,In stock,
+ZINCOVIT TAB 15'S,Zinc multivitamin,105.0,Low,
+EVION 400 CAP 10'S,Vitamin E 400mg,38.0,In stock,
+CALCIMAX FORTE TAB 30'S,Calcium supplement,240.0,In stock,
+PROTEIN POWDER 200G,Nutrition supplement,399.0,In stock,
+HORLICKS 500G,Health drink,285.0,In stock,
+PEDIASURE 400G,Kids nutrition,625.0,Low,
+CERELAC 300G,Baby cereal,299.0,In stock,
+PAMPERS PANTS M 10'S,Baby diapers,199.0,In stock,
+WHISPER ULTRA 15'S,Sanitary pads,180.0,In stock,
+STAYFREE SECURE 20'S,Sanitary pads,95.0,In stock,
+DUREX EXTRA TIME 10'S,Condoms,220.0,In stock,
+MOOV PAIN RELIEF 30G,Pain relief cream,145.0,In stock,
+IODEX BALM 16G,Pain balm,65.0,In stock,
+ZANDU BALM 25ML,Ayurvedic balm,90.0,In stock,
+AMRUTANJAN 30ML,Pain balm,75.0,Low,
+KAYAM CHURNA 100G,Ayurvedic laxative,110.0,In stock,
+ISABGOL HUSK 100G,Psyllium husk,135.0,In stock,
+DABUR HAJMOLA 120'S,Digestive tablets,60.0,In stock,
+GASOFast SACHET,Antacid powder,10.0,In stock,
+UNIENZYME TAB 15'S,Digestive enzymes,85.0,In stock,
+SPORLAC DS SACHET,Probiotic,45.0,Low,
+ENTEROGERMINA 5ML,Probiotic suspension,55.0,In stock,
+NORMET TAB 10'S,Ofloxacin + Ornidazole,95.0,Out of stock,
+CIPLOX 500 TAB 10'S,Ciprofloxacin 500mg,68.0,In stock,
+AMOXICILLIN 500 CAP 10'S,Amoxicillin 500mg,85.0,In stock,
+AUGMENTIN 625 TAB 6'S,Amoxicillin + Clavulanate,204.0,Low,
+PARACETAMOL SYRUP 60ML,Paracetamol syrup,35,In stock,
