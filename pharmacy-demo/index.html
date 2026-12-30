@@ -60,7 +60,7 @@ h1,h2{font-family:Fraunces,Georgia,serif;letter-spacing:-.01em}
 .card{border-radius:24px;box-shadow:0 18px 44px rgba(7,94,69,.09);border-color:#dfeee6}
 .stockcard{margin-top:-64px}
 .med{transition:transform .15s,box-shadow .15s,border-color .15s}.med:hover{transform:translateY(-3px);box-shadow:0 16px 34px rgba(7,94,69,.13);border-color:#bfe3d2}
-.tile{background:linear-gradient(145deg,#e8f6ef,#cdeedd);font-size:24px}
+.tile{background:linear-gradient(145deg,#e8f6ef,#cdeedd)}.tile svg{width:27px;height:27px}
 .search:focus{outline:3px solid #bfe9d8;border-color:#0a7a58}
 .searchbtn{background:linear-gradient(145deg,#0a7a58,#075e45)}
 .live{animation:pulse 2s infinite}@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(10,122,88,.25)}50%{box-shadow:0 0 0 7px rgba(10,122,88,0)}}
@@ -84,7 +84,7 @@ footer{background:linear-gradient(160deg,#0b2e22,#10231c)}
 <div class="detail">📍&nbsp; Moradabad, Uttar Pradesh 244001</div>
 <div class="detail">🕐&nbsp; Mon – Sat: 8:00 AM – 10:00 PM<br>&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;Sunday: 9:00 AM – 2:00 PM</div>
 <div class="cta"><a class="btn call" href="tel:+917017383153">📞 Call</a><a class="btn wa" href="https://wa.me/917017383153" target="_blank" rel="noopener">WhatsApp</a></div>
-<div class="stats"><div><b id="count">60</b><span>Medicines</span></div><div><b>2</b><span>Licences</span></div><div><b id="updated">—</b><span>Updated</span></div></div>
+<div class="stats"><div><b id="count">63</b><span>Medicines</span></div><div><b>2</b><span>Licences</span></div><div><b id="updated">—</b><span>Updated</span></div></div>
 </div></header>
 
 <main class="wrap">
@@ -93,7 +93,7 @@ footer{background:linear-gradient(160deg,#0b2e22,#10231c)}
 <p class="sub">Check availability and MRP before you visit</p>
 <div class="searchrow"><input class="search" id="q" type="search" placeholder="Search medicine or salt, e.g. Dolo"><button class="searchbtn" id="searchbtn">Search</button></div>
 <div class="medgrid" id="grid"><p class="sub">Loading stock…</p></div>
-<button class="viewall" id="viewall">View all 60 medicines →</button>
+<button class="viewall" id="viewall">View all 63 medicines →</button>
 </section>
 
 <section class="card"><div class="eyebrow">Verified licence information</div><h2 style="margin-top:6px">Drug licence details</h2>
@@ -163,6 +163,25 @@ const grid=document.getElementById('grid'),q=document.getElementById('q'),viewal
 const esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 function normalise(rows){return rows.map(r=>{const o={};Object.keys(r).forEach(k=>o[k.trim().toLowerCase()]=r[k]);
 return{name:o.name||o.medicine||'',composition:o.composition||o.salt||'',mrp:o.mrp||o.price||'',stock:o.stock||o.availability||'In stock'}}).filter(p=>p.name)}
+
+const ICONS={
+syrup:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8" stroke-linecap="round"><path d="M10 3h4M10.5 3v3L8 8.5V20a1.5 1.5 0 0 0 1.5 1.5h5A1.5 1.5 0 0 0 16 20V8.5L13.5 6V3"/><path d="M8 13h8" stroke="#e8a13a"/></svg>',
+tablet:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8"><circle cx="12" cy="12" r="8"/><path d="M6.5 6.5l11 11" stroke="#e8a13a"/></svg>',
+capsule:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8"><rect x="3" y="8.5" width="18" height="7" rx="3.5" transform="rotate(-35 12 12)"/><path d="M12 5.5v13" stroke="#e8a13a" transform="rotate(-35 12 12)"/></svg>',
+injection:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8" stroke-linecap="round"><path d="M14 4l6 6M16.5 3.5l4 4M13 7l4 4-6.5 6.5H6v-4.5L13 7z"/><path d="M6 14l-3 6" stroke="#e8a13a"/><path d="M10 10l4 4"/></svg>',
+gel:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8" stroke-linejoin="round"><path d="M9 4h6l1 13a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2L9 4z"/><path d="M9 4l1-2h4l1 2M8.5 11h7" stroke="#e8a13a"/></svg>',
+drops:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8" stroke-linejoin="round"><path d="M12 3c3.5 4.5 6 8 6 11a6 6 0 1 1-12 0c0-3 2.5-6.5 6-11z"/><path d="M9.5 14a2.5 2.5 0 0 0 2 3" stroke="#e8a13a"/></svg>',
+sachet:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8" stroke-linejoin="round"><rect x="6" y="4" width="12" height="16" rx="1.5"/><path d="M6 8h12M6 16h12" stroke="#e8a13a"/></svg>',
+device:'<svg viewBox="0 0 24 24" fill="none" stroke="#075e45" stroke-width="1.8" stroke-linecap="round"><path d="M12 20s-7-4.3-7-10a4 4 0 0 1 7-2.6A4 4 0 0 1 19 10c0 5.7-7 10-7 10z"/><path d="M6 12h3l1.5-3 2 5L14 12h4" stroke="#e8a13a"/></svg>'};
+function iconFor(p){const t=((p.name||'')+' '+(p.composition||'')+' '+(p.category||'')).toUpperCase();
+ if(/INJECTION|INSULIN|VIAL|AMP/.test(t))return ICONS.injection;
+ if(/SYRUP|SUSPENSION|LIQUID|ML/.test(t)&&!/DROPS|BALM|VAPORUB/.test(t))return ICONS.syrup;
+ if(/DROPS/.test(t))return ICONS.drops;
+ if(/GEL|OINTMENT|CREAM|BALM|VAPORUB/.test(t))return ICONS.gel;
+ if(/SACHET|POWDER|CHURNA|HUSK/.test(t))return ICONS.sachet;
+ if(/THERMOMETER|MONITOR|GLUCOMETER|STRIPS|MASK|GLOVES|COTTON|BANDAGE|STRIP|SANITIZER|DIAPER|PADS|CONDOM/.test(t))return ICONS.device;
+ if(/CAP|CAPSULE/.test(t))return ICONS.capsule;
+ return ICONS.tablet;}
 function render(){
  const term=q.value.trim().toLowerCase();
  let list=products.filter(p=>!term||(p.name+' '+p.composition).toLowerCase().includes(term));
@@ -170,7 +189,7 @@ function render(){
  document.getElementById('count').textContent=products.length||60;
  viewall.textContent=showAll?'Show less ↑':('View all '+products.length+' medicines →');
  viewall.style.display=(!term&&products.length>9)?'block':'none';
- grid.innerHTML=list.length?list.map(p=>`<article class="med"><div class="tile">💊</div><div style="flex:1;min-width:0">
+ grid.innerHTML=list.length?list.map(p=>`<article class="med"><div class="tile">${iconFor(p)}</div><div style="flex:1;min-width:0">
  <h3>${esc(p.name)}</h3>${p.composition?`<div class="salt">${esc(p.composition)}</div>`:''}
  <div class="pricerow"><span class="price">₹${Number(p.mrp||0).toFixed(2)}</span>
  <span class="pill ${p.stock==='Low'?'low':p.stock==='Out of stock'?'out':''}">● ${esc(p.stock)}</span></div></div></article>`).join('')
