@@ -1,20 +1,23 @@
 name,composition,mrp,stock,category
 DOLO 650 TAB 15'S,Paracetamol 650mg,33,In stock,
+BECOSULES CAP 20'S,Vitamin B Complex,55.0,In stock,
+COUGH SYRUP 100ML,Dextromethorphan syrup,98,In stock,Syrup
+INSULIN INJECTION 10ML,Insulin glargine injection,565,Low,Injection
+DIGENE GEL 200ML,Antacid,145.0,In stock,
+ORS ELECTRAL SACHET,Oral Rehydration Salt,21,In stock,
+EYE DROPS 10ML,Carboxymethylcellulose eye drops,135,In stock,Drops
 PAN 40 TAB 15'S,Pantoprazole 40mg,162,In stock,
+VOLINI GEL 30G,Diclofenac gel,135.0,In stock,
 TELMA 40 TAB 15'S,Telmisartan 40mg,236,In stock,
 GLYCOMET GP 1 TAB,Metformin + Glimepiride,138,Out of stock,
 SHELCAL 500 TAB 15'S,Calcium + Vitamin D3,128,Low,
 MONTAIR LC TAB 10'S,Montelukast + Levocetirizine,262.5,In stock,
 AZITHRAL 500 TAB 5'S,Azithromycin 500mg,119.5,Low,
 LIV 52 TAB 100'S,,185,In stock,
-ORS ELECTRAL SACHET,Oral Rehydration Salt,21,In stock,
 CROCIN ADVANCE TAB 15'S,Paracetamol 500mg,30.0,In stock,
-DIGENE GEL 200ML,Antacid,145.0,In stock,
-BECOSULES CAP 20'S,Vitamin B Complex,55.0,In stock,
 OMEZ 20 CAP 15'S,Omeprazole 20mg,72.0,In stock,
 METROGYL 400 TAB 15'S,Metronidazole 400mg,28.0,Low,
 CETZINE TAB 10'S,Cetirizine 10mg,42.0,In stock,
-VOLINI GEL 30G,Diclofenac gel,135.0,In stock,
 BETADINE OINTMENT 20G,Povidone iodine,95.0,In stock,
 ENO SACHET,Fruit salt,10.0,In stock,
 PUDIN HARA CAP 10'S,Ayurvedic digestive,40.0,In stock,
@@ -59,6 +62,3 @@ CIPLOX 500 TAB 10'S,Ciprofloxacin 500mg,68.0,In stock,
 AMOXICILLIN 500 CAP 10'S,Amoxicillin 500mg,85.0,In stock,
 AUGMENTIN 625 TAB 6'S,Amoxicillin + Clavulanate,204.0,Low,
 PARACETAMOL SYRUP 60ML,Paracetamol syrup,35,In stock,
-COUGH SYRUP 100ML,Dextromethorphan syrup,98,In stock,Syrup
-INSULIN INJECTION 10ML,Insulin glargine injection,565,Low,Injection
-EYE DROPS 10ML,Carboxymethylcellulose eye drops,135,In stock,Drops
