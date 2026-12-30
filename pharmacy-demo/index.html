@@ -70,8 +70,6 @@ footer{background:#10231c;color:#dcebe4;padding:34px 0 130px;margin-top:26px}foo
 <div class="searchrow"><input class="search" id="q" type="search" placeholder="Search medicine or salt, e.g. Dolo"><button class="searchbtn" id="searchbtn">Search</button></div>
 <div class="medgrid" id="grid"><p class="sub">Loading stock…</p></div>
 <button class="viewall" id="viewall">View all 60 medicines →</button>
-<div class="upload"><b style="color:var(--ink)">Store owner:</b> update stock from your Excel sheet — pick the file and this page refreshes instantly. Columns: name, composition, mrp, stock.
-<div style="margin-top:10px"><input type="file" id="file" accept=".xlsx,.xls,.csv"></div></div>
 </section>
 
 <section class="card"><div class="eyebrow">Verified licence information</div><h2 style="margin-top:6px">Drug licence details</h2>
@@ -164,7 +162,5 @@ async function load(){
  document.getElementById('updated').textContent=new Date().toLocaleDateString('en-IN',{day:'numeric',month:'short'});
  render();
 }
-document.getElementById('file').onchange=async e=>{const f=e.target.files[0];if(!f)return;
- const wb=XLSX.read(await f.arrayBuffer());products=normalise(XLSX.utils.sheet_to_json(wb.Sheets[wb.SheetNames[0]]));showAll=true;render();};
 load().catch(()=>{grid.innerHTML='<p class="sub">Stock could not be loaded. Please call or WhatsApp the store.</p>'});
 </script></body></html>
